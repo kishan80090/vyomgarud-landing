@@ -1,0 +1,60 @@
+.capabilities-section {
+  padding: 100px 20px;
+  text-align: center;
+  background-color: #121212;
+  color: #fff;
+}
+.capabilities-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ff7b00;
+  margin-bottom: 60px;
+  opacity: 0;
+  animation: fadeDown 0.7s forwards;
+}
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.capability-card {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid #333;
+  border-radius: 20px;
+  padding: 30px 20px;
+  transition: all 0.3s ease;
+  opacity: 0;
+  animation: fadeUp 0.8s forwards;
+  animation-delay: 0.2s;
+}
+.capability-card:hover {
+  border-color: #ff7b00;
+  box-shadow: 0 0 20px rgba(255, 123, 0, 0.5);
+}
+.capability-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ff7b00;
+  margin-bottom: 10px;
+}
+.capability-desc {
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.6;
+}
+@keyframes fadeDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 768px) {
+  .capabilities-title { font-size: 2.2rem; }
+  .capability-title { font-size: 1.3rem; }
+  .capability-desc { font-size: 0.95rem; }
+}

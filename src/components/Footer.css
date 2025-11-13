@@ -1,0 +1,26 @@
+.footer {
+  padding: 20px 0;
+  background-color: #000;
+  text-align: center;
+  color: #888;
+  border-top: 1px solid #222;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.footer-subtext {
+  font-size: 0.8rem;
+  color: #555;
+}
+@media (max-width: 768px) {
+  .footer p {
+    font-size: 0.85rem;
+  }
+  .footer-subtext {
+    font-size: 0.75rem;
+  }
+}

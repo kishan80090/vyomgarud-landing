@@ -1,0 +1,77 @@
+.hero-section {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  background: linear-gradient(to bottom, #000000, #1b1b1b, #000000);
+  overflow: hidden;
+}
+.hero-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 4rem;
+  color: #ff7b00;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+  text-shadow: 0 0 15px rgba(255, 123, 0, 0.4);
+  animation: fadeDown 1s ease forwards;
+}
+.hero-tagline {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  color: #ccc;
+  font-weight: 300;
+  margin-top: 20px;
+  animation: fadeUp 1s ease 0.5s forwards;
+  opacity: 0;
+}
+.hero-btn {
+  margin-top: 40px;
+  padding: 15px 40px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: black;
+  background-color: #ff7b00;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(255, 123, 0, 0.5);
+  opacity: 0;
+  animation: fadeIn 1s ease 1s forwards;
+}
+.hero-btn:hover {
+  background-color: white;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 123, 0, 0.8);
+}
+.hero-footer {
+  position: absolute;
+  bottom: 20px;
+  color: #888;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+@keyframes fadeDown {
+  0% { opacity: 0; transform: translateY(-50px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(50px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@media (max-width: 768px) {
+  .hero-title { font-size: 3rem; }
+  .hero-tagline { font-size: 1.2rem; }
+  .hero-btn { padding: 12px 30px; font-size: 0.9rem; }
+}
